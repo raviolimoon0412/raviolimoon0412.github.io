@@ -20,6 +20,7 @@ body {
     display: flex;
     min-height: 100vh;
     overflow-x: hidden;
+    background-image: url('https://github.com/raviolimoon0412/raviolimoon0412.github.io/blob/main/logo.jpg')
 }
 
 /* Sidebar Styling */
